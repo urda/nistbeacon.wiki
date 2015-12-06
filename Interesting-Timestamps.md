@@ -3,4 +3,4 @@
   - [`Next = 1378971540`](https://beacon.nist.gov/rest/record/next/1378971480)
     - Interesting reason: `<statusCode>2</statusCode>`
       - [`1378971420 points to 1378971480`](https://beacon.nist.gov/rest/record/1378971420)
-      - 1378971360 + 60 = 1378971420
+      - `1378971360 + 60 = 1378971420`
