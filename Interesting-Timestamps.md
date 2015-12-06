@@ -1,4 +1,4 @@
 - [1378971480](https://beacon.nist.gov/rest/record/1378971480)
-  - ```<statusCode>2</statusCode>```
-  - [Previous](https://beacon.nist.gov/rest/record/previous/1378971480)
-  - [Next](https://beacon.nist.gov/rest/record/next/1378971480)
+  - Why: ```<statusCode>2</statusCode>```
+  - [`Previous = 1378971360`](https://beacon.nist.gov/rest/record/previous/1378971480)
+  - [`Next = 1378971540`](https://beacon.nist.gov/rest/record/next/1378971480)
