@@ -25,6 +25,8 @@ Please see the [CHANGELOG](https://github.com/urda/nistbeacon/blob/master/CHANGE
 
 ### v1.0.0
 
+[GitHub Milestone Issue](https://github.com/urda/nistbeacon/milestones/v1.0.0)
+
 - **The first public release!**
   - No features planned for this release. This release will be basically used for creating the first production-ready library.
 
