@@ -1,1 +1,1 @@
-Welcome to the py_nist_beacon wiki!
+Welcome to the `nistbeacon` wiki!
