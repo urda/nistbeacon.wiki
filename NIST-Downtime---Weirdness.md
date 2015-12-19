@@ -34,3 +34,12 @@ In [4]: for node in tree.getiterator():
 <Element '{http://beacon.nist.gov/record/0.1/}outputValue' at 0x106521ef8>
 <Element '{http://beacon.nist.gov/record/0.1/}statusCode' at 0x106521f98>
 ```
+
+The research continues ...
+
+```python
+In [x]: element = tree.find("nist:version", namespaces=dict(nist="http://beacon.nist.gov/record/0.1/"))
+
+In [x]: element.text
+Out[x]: 'Version 1.0'
+```
