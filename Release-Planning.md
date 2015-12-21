@@ -23,6 +23,22 @@ Please see the [CHANGELOG](https://github.com/urda/nistbeacon/blob/master/CHANGE
 
 ## Future releases
 
+### v0.9.0
+
+- Make tests pass locally instead? (NIST Downtime? No Internet?)
+  - Note: On Saturday December 19th the Beacon will need to undergo
+    scheduled maintenance. At various points during the maintenance
+    period new values will be unavailable. **The existing values,
+    this page, and REST service will still be available during
+    the maintenance window.**
+- Function to convert output to ranged int?
+- Maybe something like:
+
+    ```python
+    def my_rand(beacon.output, a, b):
+        return (beacon.output % ((b + 1) - a)) + a
+    ```
+
 ### v1.0.0
 
 [GitHub Milestone Related Issues](https://github.com/urda/nistbeacon/milestones/v1.0.0)
