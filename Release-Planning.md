@@ -19,13 +19,11 @@ Of course it should be noted that **any 0.X.Y release** should be considered **p
 
 ## Current release being built
 
-Please see the [CHANGELOG](https://github.com/urda/nistbeacon/blob/master/CHANGELOG.md) for notes on the current release under construction.
-
-## Future releases
-
-### v0.9.x
+### v0.9.1
 
 - Pending NIST updates from Dec 19th changes, `nistbeacon` may need to handle namespaces better.
+
+## Future releases
 
 ### v1.0.0
 
