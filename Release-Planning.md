@@ -21,7 +21,7 @@ Of course it should be noted that **any 0.X.Y release** should be considered **p
 
 ### v0.9.x
 
-- ???
+- I would really like to cleanup testing!
 
 ## Future releases
 
