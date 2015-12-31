@@ -21,7 +21,7 @@ Of course it should be noted that **any 0.X.Y release** should be considered **p
 
 ### v0.9.x
 
-- Pending NIST updates from Dec 19th changes, `nistbeacon` may need to handle namespaces better.
+- ???
 
 ## Future releases
 
