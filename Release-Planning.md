@@ -22,6 +22,7 @@ Of course it should be noted that **any 0.X.Y release** should be considered **p
 ### v0.9.x
 
 - I would really like to cleanup testing!
+- `NistBeaconCrypto` should probably accept raw data instead of structs / other values.
 
 ## Future releases
 
