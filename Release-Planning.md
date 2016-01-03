@@ -23,6 +23,28 @@ Of course it should be noted that **any 0.X.Y release** should be considered **p
 
 - Testing cleanup / organizing
 - Constants cleanup / organizing
+  - `NIST_XML_TEMPLATE` should probably be removed from constants and placed into the xml handler as-is.
+  - `NIST_KEY_*` should have a docblock or some additional detailing their purpose.
+  - `NIST_INIT_RECORD` should be renamed `NIST_INIT_RECORD_JSON` ?
+  - `NIST_CER_FILE` and `NIST_RSA_KEY` should probably be pushed into `NistBeaconCrypto`
+    ```bash
+    $ ack NIST_CER_FILE
+    CHANGELOG.md
+    131:    - Original CER file as a string: `nist_beacon_constants.py - NIST_CER_FILE`    
+
+    nistbeacon/constants.py
+    72:NIST_CER_FILE = (
+
+    $ ack NIST_RSA_KEY
+    CHANGELOG.md
+    132:    - Original Public Key as a string: `nist_beacon_constants.py - NIST_RSA_KEY`    
+
+    nistbeacon/constants.py
+    119:NIST_RSA_KEY = (    
+
+    nistbeacon/nistbeaconcrypto.py
+    33:    _rsa_key = RSA.importKey(cn.NIST_RSA_KEY)
+    ```
 
 ## Future releases
 
