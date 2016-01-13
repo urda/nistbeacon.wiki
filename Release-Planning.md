@@ -33,7 +33,8 @@ Of course it should be noted that **any 0.X.Y release** should be considered **p
 [GitHub Milestone Related Issues](https://github.com/urda/nistbeacon/milestones/v1.0.0)
 
 - **The first public release!**
-  - No features planned for this release. This release will be basically used for creating the first production-ready library.
+- No features planned for this release. This release will be basically used for creating the first production-ready library.
+- Previous releases (`0.x.y`) will be archived away to reduce release tags and prevent old version usage.
 
 ### v1.1.0 (and beyond)
 
